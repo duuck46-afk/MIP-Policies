@@ -1,80 +1,116 @@
-# Mentally Ill Pirates (MIP) — Privacy Policy
+Here is the full, detailed **`privacy.html`** matching `terms.html` (clean white background, proper headings, paragraphs, and bullet lists):
 
-**Last Updated:** December 23, 2026
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentally Ill Pirates (MIP) - Privacy Policy</title>
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #111827;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 24px;
+    }
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    h2 { font-size: 1.2rem; margin-top: 28px; margin-bottom: 8px; border-bottom: 1px solid #e5e7eb; padding-bottom: 4px; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0 14px 24px; }
+    li { margin: 6px 0; }
+    .meta { color: #4b5563; margin-bottom: 24px; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Mentally Ill Pirates (MIP) — Privacy Policy</h1>
+  <p class="meta"><strong>Last Updated:</strong> December 23, 2026 &nbsp;|&nbsp; <a href="./terms.html">Terms of Service</a></p>
 
-## 1. Introduction and Scope
-Welcome to **Mentally Ill Pirates (MIP)** and **The Dead Man's Horizon** bot suite. This Privacy Policy explains how information is collected, processed, stored, and protected when you interact with the MIP Discord bots, including the **Mentally Ill Pirates Ranking System**.
+  <h2>1. Introduction and Scope</h2>
+  <p>Welcome to <strong>Mentally Ill Pirates (MIP)</strong> and <strong>The Dead Man's Horizon</strong> bot suite. This Privacy Policy explains how information is collected, processed, stored, and protected when you interact with the MIP Discord bots, including the <strong>Mentally Ill Pirates Ranking System</strong>.</p>
+  <p>Throughout this policy, "MIP," "we," "our," and "us" refer to the operators and administrators responsible for the MIP bots and ranking system. "You," "your," and "user" refer to any individual who interacts with or uses the bots.</p>
+  <p>By using or interacting with the MIP bots, you acknowledge that you have read and understand this Privacy Policy alongside the <a href="./terms.html">MIP Terms of Service</a> and applicable Discord policies.</p>
 
-Throughout this policy, "MIP," "we," "our," and "us" refer to the operators and administrators responsible for the MIP bots and ranking system. "You," "your," and "user" refer to any individual who interacts with or uses the bots.
+  <h2>2. Information We Collect</h2>
+  <p>Depending on which MIP bots and features are active in the server, the bots may process and store:</p>
+  <ul>
+    <li><strong>Discord Identifiers:</strong> Server (guild) IDs, channel IDs, role IDs, and user IDs.</li>
+    <li><strong>Account Metadata:</strong> Discord account creation date (used by Verification Bot to verify the 60-day / 2-month minimum account age) and server join timestamps.</li>
+    <li><strong>Ranking &amp; Combat Data:</strong> Dead Man Kills (Army track), World Kills (Navy track), deaths, K/D ratios, and Army/Navy rank tiers.</li>
+    <li><strong>Screenshot Submissions:</strong> Uploaded screenshot URLs, OCR-extracted text/numbers/dates, submission timestamps, and approval/rejection/expiration status.</li>
+    <li><strong>Activity &amp; Engagement Data:</strong> Message counts, chat XP, activity levels, and event RSVPs.</li>
+    <li><strong>Moderation &amp; Security Records:</strong> Spam/content offense counts, temporary ban expiration timestamps, anti-nuke audit alerts, and edited/deleted message logs (when Log Bot is enabled).</li>
+    <li><strong>Support &amp; Configuration Data:</strong> FAQ topics, help-desk requests, and server setup configurations.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect Discord passwords, email addresses, payment information, or private DMs unrelated to bot commands.</p>
 
-By using or interacting with the MIP bots, you acknowledge that you have read and understand this Privacy Policy alongside the [MIP Terms of Service](./TERMS_OF_SERVICE.md) and applicable Discord policies.
+  <h2>3. How We Use Information</h2>
+  <p>Information processed by the MIP bots is used solely to operate, secure, and improve the community experience, including:</p>
+  <ul>
+    <li>Running the <strong>Mentally Ill Pirates Ranking System</strong> (Army &amp; Navy kill tracking and leaderboards).</li>
+    <li>Enforcing today-only screenshot verification and 30-minute same-day staff review deadlines.</li>
+    <li>Verifying minimum Discord account age (60 days) and Terms/Privacy acknowledgment before granting server access.</li>
+    <li>Protecting the server against raids, nukes, unauthorized bots, spam, and prohibited content.</li>
+    <li>Posting welcome messages, announcements, server statistics, events, and audit logs.</li>
+    <li>Responding to support requests and troubleshooting technical issues.</li>
+  </ul>
 
-## 2. Information We Collect
-Depending on which MIP bots and features are active in the server, the bots may process and store:
-- **Discord Identifiers:** Server (guild) IDs, channel IDs, role IDs, and user IDs.
-- **Account Metadata:** Discord account creation date (used by Verification Bot to verify the 60-day / 2-month minimum account age) and server join timestamps.
-- **Ranking & Combat Data:** Dead Man Kills (Army track), World Kills (Navy track), deaths, K/D ratios, and Army/Navy rank tiers.
-- **Screenshot Submissions:** Uploaded screenshot URLs, OCR-extracted text/numbers/dates, submission timestamps, and approval/rejection/expiration status.
-- **Activity & Engagement Data:** Message counts, chat XP, activity levels, and event RSVPs.
-- **Moderation & Security Records:** Spam/content offense counts, temporary ban expiration timestamps, anti-nuke audit alerts, and edited/deleted message logs (when Log Bot is enabled).
-- **Support & Configuration Data:** FAQ topics, help-desk requests, and server setup configurations.
+  <h2>4. How Data Is Stored</h2>
+  <p>All persistent bot data is stored locally in <strong>SQLite database files</strong> managed by the server operator hosting the MIP bot suite.</p>
+  <p>We do not sell, rent, or trade user data to third parties or advertisers.</p>
 
-We do **not** collect Discord passwords, email addresses, payment information, or private DMs unrelated to bot commands.
+  <h2>5. Screenshot Processing and OCR</h2>
+  <p>When you upload a game screenshot in <strong>#kill-feed</strong> or via <code>/track screenshot</code>:</p>
+  <ul>
+    <li>The image is temporarily read in memory to extract kill/death numbers and verify that the screenshot displays <strong>today's date</strong>.</li>
+    <li>The Discord attachment URL and submission metadata are stored in SQLite for the <strong>30-minute</strong> same-day review window and for audit history.</li>
+    <li>Screenshots are never sold or used to train external AI models.</li>
+  </ul>
 
-## 3. How We Use Information
-Information processed by the MIP bots is used solely to operate, secure, and improve the community experience, including:
-- Running the **Mentally Ill Pirates Ranking System** (Army & Navy kill tracking and leaderboards).
-- Enforcing today-only screenshot verification and 30-minute same-day staff review deadlines.
-- Verifying minimum Discord account age (60 days) before granting server access.
-- Protecting the server against raids, nukes, unauthorized bots, spam, and prohibited content.
-- Posting welcome messages, announcements, server statistics, events, and audit logs.
-- Responding to support requests and troubleshooting technical issues.
+  <h2>6. Message Content and Audit Logging</h2>
+  <p>When <strong>Moderation Bot</strong> or <strong>Log Bot</strong> is enabled:</p>
+  <ul>
+    <li>Message content is inspected in real time solely to detect rapid spam and prohibited content (such as hate speech, extremist content, or Discord-ToS violations).</li>
+    <li>Deleted or edited messages may be logged to the server's private <strong>#mod-logs</strong> channel for staff accountability and server safety.</li>
+  </ul>
 
-## 4. How Data Is Stored
-All persistent bot data is stored locally in **SQLite database files** (`data/bot.db` and `shared/horizon_shared.db`) managed by the server operator hosting the MIP bot suite.
+  <h2>7. Data Sharing and Third Parties</h2>
+  <p>The MIP bots operate on the <strong>Discord</strong> platform and rely on Discord's API to deliver messages, embeds, and slash commands. Your interactions are also governed by Discord's Privacy Policy.</p>
+  <p>If Tesseract OCR is enabled on the host machine, screenshot text extraction runs locally on that host machine without sending images to external cloud OCR APIs.</p>
 
-We do not sell, rent, or trade user data to third parties or advertisers.
+  <h2>8. Data Retention</h2>
+  <p>We retain data only as long as needed for server operations, ranking leaderboards, and security:</p>
+  <ul>
+    <li><strong>Ranking &amp; Activity Stats:</strong> Retained while you participate in the server or until reset/removed by an administrator.</li>
+    <li><strong>Temporary Bans:</strong> Automatically cleared from the active temp-ban table once the ban duration expires.</li>
+    <li><strong>Moderation &amp; Audit Logs:</strong> Retained as needed to prevent ban evasion, repeat offenses, and security abuse.</li>
+  </ul>
 
-## 5. Screenshot Processing and OCR
-When you upload a game screenshot in `#kill-feed` or via `/track screenshot`:
-- The image is temporarily read in memory to extract kill/death numbers and verify that the screenshot displays **today's date**.
-- The Discord attachment URL and submission metadata are stored in SQLite for up to **30 minutes** (same-day review window) and for audit history.
-- Screenshots are never sold or used to train external AI models.
+  <h2>9. Your Rights and Data Requests</h2>
+  <p>Depending on applicable law and server administration policies, you may request:</p>
+  <ul>
+    <li>Access to the ranking, activity, or offense data stored for your Discord user ID.</li>
+    <li>Correction of inaccurate kill/rank records.</li>
+    <li>Deletion of your stored ranking or activity records (subject to legitimate security/anti-abuse retention needs).</li>
+  </ul>
+  <p>To submit a request, contact the <strong>Mentally Ill Pirates (MIP)</strong> administrators via <strong>#help-desk</strong> in the official server.</p>
 
-## 6. Message Content and Audit Logging
-When **Moderation Bot** or **Log Bot** is enabled:
-- Message content is inspected in real time solely to detect rapid spam and prohibited content (such as hate speech, extremist content, or Discord-ToS violations).
-- Deleted or edited messages may be logged to the server's private `#mod-logs` channel for staff accountability and server safety.
+  <h2>10. Children's Privacy</h2>
+  <p>The MIP bots are not intended for individuals who do not meet Discord's minimum age requirements or applicable local laws. If we learn that data from an underage user has been collected in violation of Discord policy, administrators may remove the user and delete associated records.</p>
 
-## 7. Data Sharing and Third Parties
-The MIP bots operate on the **Discord** platform and rely on Discord's API to deliver messages, embeds, and slash commands. Your interactions are also governed by Discord's Privacy Policy.
+  <h2>11. Security</h2>
+  <p>We take reasonable technical precautions to protect bot databases and configuration files (including keeping bot tokens in local <code>.env</code> files and restricting <strong>#mod-logs</strong> and <strong>#staff-chat</strong> to staff). However, no system is 100% immune to security risks.</p>
 
-If Tesseract OCR is enabled on the host machine, screenshot text extraction runs locally on that host machine without sending images to external cloud OCR APIs.
+  <h2>12. Changes to This Privacy Policy</h2>
+  <p>We may update this Privacy Policy as the MIP bots, ranking system, or legal requirements evolve. Updated versions will include a revised "Last Updated" date. Continued use of the bots after changes take effect indicates acceptance of the updated policy.</p>
 
-## 8. Data Retention
-We retain data only as long as needed for server operations, ranking leaderboards, and security:
-- **Ranking & Activity Stats:** Retained while you participate in the server or until reset/removed by an administrator.
-- **Temporary Bans:** Automatically cleared from the active temp-ban table once the ban duration expires.
-- **Moderation & Audit Logs:** Retained as needed to prevent ban evasion, repeat offenses, and security abuse.
-
-## 9. Your Rights and Data Requests
-Depending on applicable law and server administration policies, you may request:
-- Access to the ranking, activity, or offense data stored for your Discord user ID.
-- Correction of inaccurate kill/rank records.
-- Deletion of your stored ranking or activity records (subject to legitimate security/anti-abuse retention needs).
-
-To submit a request, contact the **Mentally Ill Pirates (MIP)** administrators via `#help-desk` in the official server.
-
-## 10. Children's Privacy
-The MIP bots are not intended for individuals who do not meet Discord's minimum age requirements or applicable local laws. If we learn that data from an underage user has been collected in violation of Discord policy, administrators may remove the user and delete associated records.
-
-## 11. Security
-We take reasonable technical precautions to protect bot databases and configuration files (including keeping bot tokens in local `.env` files and restricting `#mod-logs` and `#staff-chat` to staff). However, no system is 100% immune to security risks.
-
-## 12. Changes to This Privacy Policy
-We may update this Privacy Policy as the MIP bots, ranking system, or legal requirements evolve. Updated versions will include a revised "Last Updated" date. Continued use of the bots after changes take effect indicates acceptance of the updated policy.
-
-## 13. Contact Information
-For questions or privacy requests, reach out to the **Mentally Ill Pirates (MIP)** administrators through `#help-desk` in the official MIP Discord server.
-
-Please do not share passwords, bot tokens, or sensitive personal credentials when contacting staff.
+  <h2>13. Contact Information</h2>
+  <p>For questions or privacy requests, reach out to the <strong>Mentally Ill Pirates (MIP)</strong> administrators through <strong>#help-desk</strong> in the official MIP Discord server.</p>
+  <p>Please do not share passwords, bot tokens, or sensitive personal credentials when contacting staff.</p>
+</body>
+</html>
+```
